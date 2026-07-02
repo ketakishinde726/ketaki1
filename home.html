@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ketaki Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+}
+/* ===== ANIMATIONS ===== */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* Navbar */
+nav{
+    background:#03133d;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#2e8bff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#2e8bff;
+}
+
+.hero{
+    min-height:100vh;
+   background:#031b5a;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    color:#fff;
+}
+
+.hero-text{
+    width:55%;
+}
+
+.hero-text h4{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.hero-text h1{
+    font-size:75px;
+    line-height:75px;
+    margin-bottom:10px;
+}
+
+.hero-text h1 span{
+    color:#4da6ff;
+}
+
+.hero-text h3{
+    color:#4da6ff;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:30px;
+    margin-bottom:25px;
+}
+
+.hero-image{
+    width:40%;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    object-position:top center;
+    border:8px solid white;
+    box-shadow:0 0 25px rgba(255,255,255,.5);
+}
+
+.hero-btns{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.btn{
+    text-decoration:none;
+    background:#2e8bff;
+    color:white;
+    padding:12px 25px;
+    border-radius:6px;
+}
+
+.btn2{
+    background:transparent;
+    border:2px solid white;
+}
+
+.social-icons{
+    margin-top:20px;
+}
+
+.social-icons a{
+    color:white;
+    margin-right:15px;
+    font-size:22px;
+}
+/* ===== Sections ===== */
+
+.section{
+    padding:100px 8%;
+}
+
+.bg{
+    background:#eef3ff;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section h2{
+    text-align:center;
+    font-size:42px;
+    color:#03133d;
+    margin-bottom:40px;
+}
+
+.section p{
+    font-size:18px;
+    line-height:30px;
+    text-align:center;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.4s;
+    animation:fadeUp 1s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+.card h3{
+    color:#03133d;
+    margin-bottom:10px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:300px;
+    object-fit:contain;
+    background:#fff;
+    padding:10px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.4s;
+}
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+.contact-form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.contact-form button{
+    background:#2e8bff;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#0f6fff;
+}
+@media(max-width:900px){
+
+.menu-btn{
+    display:block;
+}
+
+
+.nav-links{
+    position:fixed;
+    top:70px;
+    left:-100%;
+    width:100%;
+    height:100vh;
+    background:#03133d;
+    flex-direction:column;
+    align-items:center;
+    padding-top:40px;
+    transition:.4s;
+}
+
+.nav-links li{
+    margin:20px 0;
+}
+
+.nav-links li a{
+    font-size:22px;
+}
+
+#click:checked ~ .nav-links{
+    left:0;
+}
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-text{
+    width:100%;
+    margin-top:30px;
+}
+
+.hero-image{
+    width:100%;
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    object-fit:contain;
+    background:white;
+    border-radius:50%;
+    border:8px solid white;
+}
+.hero-text h1{
+    font-size:50px;
+    line-height:55px;
+}
+
+.hero-text h2{
+    font-size:24px;
+}
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">
+Ketaki <span>Portfolio</span>
+</div>
+
+<input type="checkbox" id="click">
+
+<label for="click" class="menu-btn">
+<i class="fas fa-bars"></i>
+</label>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#resume">Resume</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+
+
+</nav>
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <h4>Hello, I'm</h4>
+
+        <h1>
+            Ketaki<br>
+            <span>Shinde</span>
+        </h1>
+
+        <h3>Web Developer | Java Developer | IT Student</h3>
+
+        <p>
+            I am a motivated Information Technology student with a keen interest in Web Development,
+             Java, and Artificial Intelligence. Through academic and personal projects, 
+             I strive to develop innovative solutions, enhance my technical skills, 
+            and contribute to the world of technology.
+
+    </div>
+
+    <div class="hero-image">
+        <img src="ketaki.jpg" alt="Profile">
+    </div>
+
+</section>
+<!-- ABOUT -->
+<section id="about" class="section">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Ketaki Shinde, an Information Technology student with a strong passion for Web Development and Java Programming.
+             I enjoy creating user-friendly websites, developing innovative projects, and learning new technologies. 
+             I am always eager to enhance my technical skills, solve real-world problems, and explore emerging trends in the IT industry.
+             My goal is to become a skilled software developer and contribute to building impactful digital solutions.
+        </p>
+    </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <div class="container">
+
+        <h2>Projects</h2>
+
+        <!-- Project 1 -->
+       <div class="card">
+    <h3>Simple Time Tracker</h3>
+    <p>
+        Built a user-friendly Time Tracker using Java that helps users monitor task durations,
+         manage schedules, and enhance overall work efficiency.
+    </p>
+</div>
+
+        <br>
+
+        <!-- Project 2 -->
+        <div class="card">
+    <h3>Study of Water Wastage in Daily Life</h3>
+    <p>
+        Researched daily water usage habits, evaluated factors contributing to water wastage,
+         and recommended conservation strategies to support environmental sustainability and resource management.
+    </p>
+</div>
+
+    </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section bg">
+    <div class="container">
+        <h2>Certificates</h2>
+
+        <div class="gallery-grid">
+            <img src="1.jpeg" alt="Certificate 1">
+            <img src="2.jpeg" alt="Certificate 2">
+            <img src="3.jpeg" alt="Certificate 3">
+            <img src="4.jpeg" alt="Certificate 4">
+            <img src="5.jpeg" alt="Certificate 5">
+            
+        </div>
+    </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="section bg">
+    <div class="container">
+
+        <h2>My Resume</h2>
+
+        <center>
+            <a href="resume.jpeg" target="_blank" class="btn">
+                <i class="fa-solid fa-file-pdf"></i>
+                View Resume
+            </a>
+            <section id="resume" class="section bg">
+    <div class="container">
+
+    </div>
+<form class="contact-form" onsubmit="sendMail(event)">
+
+    <input
+        type="text"
+        id="fname"
+        placeholder="Your Name"
+        required>
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Your Email"
+        required>
+
+    <textarea
+        id="message"
+        rows="5"
+        placeholder="Message"
+        required></textarea>
+
+    <button type="submit">
+        Send Message
+    </button>
+
+</form>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+
+emailjs.init("kdKcXlGxsMNJop3CS");
+
+function sendMail() {
+
+    let params = {
+        first_name: document.getElementById("fname").value,
+        last_name: document.getElementById("lname").value,
+        mobile: document.getElementById("mobile").value,
+        email: document.getElementById("email").value,
+        message: document.getElementById("message").value
+    };
+
+    emailjs.send(
+        "service_mcw5rts",
+        "template_juj2kpp",
+        params
+    )
+    .then(function(response) {
+        alert("Message Sent Successfully!");
+        console.log(response);
+    })
+    .catch(function(error) {
+        alert("Failed to Send Message!");
+        console.log(error);
+    });
+}
+
+</script>
+<script>
+
+emailjs.init({
+    publicKey: "1r269xun_5asBHMLp"
+});
+
+function sendMail() {
+
+    let params = {
+
+        your_name: document.getElementById("fname").value,
+        email: document.getElementById("email").value,
+        message: document.getElementById("message").value
+
+    };
+
+    emailjs.send(
+        "service_xav9k3t",
+        "template_eazvpxo",
+        params
+    )
+    .then(function () {
+
+        alert("Message Sent Successfully!");
+
+        document.getElementById("fname").value = "";
+        document.getElementById("email").value = "";
+        document.getElementById("message").value = "";
+
+    })
+    .catch(function (error) {
+
+        alert("Failed to Send Message!");
+        console.log(error);
+
+    });
+
+}
+
+
+
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init({
+    publicKey: "yJ7U-DtWQG8Z6sxkg"
+});
+
+function sendMail(event) {
+
+    event.preventDefault();
+
+    let params = {
+        your_name: document.getElementById("fname").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        message: document.getElementById("message").value.trim()
+    };
+
+    emailjs.send(
+        "service_xav9k3t",
+        "template_eazvpxo",
+        params
+    )
+    .then(function(response) {
+
+        alert("Message Sent Successfully!");
+        console.log(response);
+
+        document.getElementById("fname").value = "";
+        document.getElementById("email").value = "";
+        document.getElementById("message").value = "";
+
+    })
+    .catch(function(error) {
+
+        console.log(error);
+        alert("Failed to Send Message!");
+
+    });
+
+    return false;
+}
+
+</script>
+</body>
+</html>

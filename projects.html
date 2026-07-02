@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - Samruddhi Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* Navbar */
+
+nav{
+    background:#03133d;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+}
+
+.logo{
+    color:#fff;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#2e8bff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#2e8bff;
+}
+
+/* Title */
+
+.page-title{
+    text-align:center;
+    padding:70px 20px 30px;
+}
+
+.page-title h1{
+    font-size:50px;
+    color:#03133d;
+}
+
+.page-title span{
+    color:#2e8bff;
+}
+
+.page-title p{
+    color:#666;
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* Projects */
+
+.projects{
+    padding:40px 8% 80px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-img{
+    height:220px;
+    overflow:hidden;
+}
+
+.project-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.project-card:hover .project-img img{
+    transform:scale(1.1);
+}
+
+.project-content{
+    padding:25px;
+}
+
+.project-content h3{
+    color:#03133d;
+    margin-bottom:15px;
+}
+
+.project-content p{
+    color:#666;
+    line-height:26px;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#2e8bff;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0c6bff;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+.page-title h1{
+    font-size:38px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        Samruddhi <span>Portfolio</span>
+    </div>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="page-title">
+    <h1>My <span>Projects</span></h1>
+    <p>Here are some of my featured projects.</p>
+</section>
+
+<section class="projects">
+
+    <div class="project-card">
+        <div class="project-img">
+            <img src="images/project1.jpg" alt="AI Chatbot">
+        </div>
+
+        <div class="project-content">
+            <h3>AI College Chatbot</h3>
+
+            <p>
+                An intelligent chatbot developed to provide
+                college information, courses, admissions,
+                and student support using AI.
+            </p>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-img">
+            <img src="images/project2.jpg" alt="Portfolio Website">
+        </div>
+
+        <div class="project-content">
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                Responsive portfolio website built using
+                HTML, CSS and JavaScript to showcase
+                skills, projects and achievements.
+            </p>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-img">
+            <img src="images/project3.jpg" alt="Student System">
+        </div>
+
+        <div class="project-content">
+            <h3>Student Management System</h3>
+
+            <p>
+                A web-based application to manage student
+                records, attendance, and academic details
+                efficiently.
+            </p>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-img">
+            <img src="images/project4.jpg" alt="E-Commerce">
+        </div>
+
+        <div class="project-content">
+            <h3>E-Commerce Website</h3>
+
+            <p>
+                Modern online shopping website with
+                product listings, shopping cart and
+                responsive user interface.
+            </p>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-img">
+            <img src="images/project5.jpg" alt="Weather App">
+        </div>
+
+        <div class="project-content">
+            <h3>Weather App</h3>
+
+            <p>
+                Real-time weather forecasting application
+                using API integration and modern UI design.
+            </p>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-img">
+            <img src="images/project6.jpg" alt="Library System">
+        </div>
+
+        <div class="project-content">
+            <h3>Library Management System</h3>
+
+            <p>
+                Digital library system to manage books,
+                issue records and student transactions.
+            </p>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>

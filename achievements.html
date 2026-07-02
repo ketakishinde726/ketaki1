@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achievements - Samruddhi Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* Navbar */
+nav{
+    background:#03133d;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#2e8bff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#2e8bff;
+}
+
+/* Heading */
+
+.title{
+    text-align:center;
+    padding:60px 20px 20px;
+}
+
+.title h1{
+    font-size:50px;
+    color:#03133d;
+}
+
+.title span{
+    color:#2e8bff;
+}
+
+.title p{
+    margin-top:15px;
+    color:#666;
+    font-size:18px;
+}
+
+/* Achievement Cards */
+
+.achievements{
+    padding:50px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:50px;
+    color:#2e8bff;
+    margin-bottom:20px;
+}
+
+.card h3{
+    color:#03133d;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#666;
+    line-height:28px;
+}
+
+/* Stats Section */
+
+.stats{
+    padding:70px 8%;
+    background:#03133d;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.stat-box{
+    color:white;
+}
+
+.stat-box h2{
+    font-size:45px;
+    color:#2e8bff;
+}
+
+.stat-box p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+.title h1{
+    font-size:38px;
+}
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        Samruddhi <span>Portfolio</span>
+    </div>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="achievements.html" class="active">Achievements</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="title">
+    <h1>My <span>Achievements</span></h1>
+    <p>Some of my academic and technical achievements.</p>
+</section>
+
+<section class="achievements">
+
+    <div class="card">
+        <i class="fas fa-award"></i>
+        <h3>Academic Excellence</h3>
+        <p>
+            Achieved excellent academic performance in
+            Computer Science and Information Technology.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>Web Development</h3>
+        <p>
+            Developed responsive websites using
+            HTML, CSS, JavaScript and modern technologies.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-robot"></i>
+        <h3>AI Chatbot Project</h3>
+        <p>
+            Successfully created AI chatbot projects
+            for educational and information systems.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-certificate"></i>
+        <h3>Certifications</h3>
+        <p>
+            Completed multiple certifications in
+            Web Development and Programming.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-users"></i>
+        <h3>Team Leadership</h3>
+        <p>
+            Worked efficiently in teams and contributed
+            to project management activities.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Innovation</h3>
+        <p>
+            Designed innovative solutions for real-world
+            technical challenges and projects.
+        </p>
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h2>10+</h2>
+        <p>Projects Completed</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>5+</h2>
+        <p>Certificates</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>3+</h2>
+        <p>Internships / Training</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>100%</h2>
+        <p>Dedication</p>
+    </div>
+
+</section>
+
+</body>
+</html>

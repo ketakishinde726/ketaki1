@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Samruddhi Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* Navbar */
+
+nav{
+    background:#03133d;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#fff;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#2e8bff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#2e8bff;
+}
+
+/* Contact Section */
+
+.contact{
+    padding:80px 8%;
+}
+
+.contact-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.contact-title h1{
+    font-size:50px;
+    color:#03133d;
+}
+
+.contact-title span{
+    color:#2e8bff;
+}
+
+.contact-title p{
+    color:#666;
+    margin-top:10px;
+}
+
+.contact-container{
+    display:flex;
+    gap:40px;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Left Side */
+
+.contact-info{
+    flex:1;
+    background:#03133d;
+    color:white;
+    padding:40px;
+    border-radius:15px;
+}
+
+.contact-info h2{
+    margin-bottom:25px;
+}
+
+.contact-info p{
+    margin-bottom:20px;
+    line-height:28px;
+}
+
+.contact-info .info{
+    margin-bottom:15px;
+}
+
+.contact-info i{
+    color:#2e8bff;
+    margin-right:10px;
+}
+
+.social{
+    margin-top:25px;
+}
+
+.social a{
+    display:inline-flex;
+    width:45px;
+    height:45px;
+    justify-content:center;
+    align-items:center;
+    border:2px solid #2e8bff;
+    border-radius:50%;
+    color:white;
+    text-decoration:none;
+    margin-right:10px;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:#2e8bff;
+}
+
+/* Right Side */
+
+.contact-form{
+    flex:1;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.contact-form h2{
+    color:#03133d;
+    margin-bottom:25px;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+}
+
+.input-box input:focus,
+.input-box textarea:focus{
+    border-color:#2e8bff;
+}
+
+textarea{
+    resize:none;
+    height:150px;
+}
+
+.btn{
+    background:#2e8bff;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0d6efd;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.contact-container{
+    flex-direction:column;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+.contact-title h1{
+    font-size:38px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">
+Samruddhi <span>Portfolio</span>
+</div>
+
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html" class="active">Contact</a></li>
+</ul>
+</nav>
+
+<section class="contact">
+
+<div class="contact-title">
+<h1>Contact <span>Me</span></h1>
+<p>Let's connect and discuss opportunities.</p>
+</div>
+
+<div class="contact-container">
+
+<div class="contact-info">
+
+<h2>Get In Touch</h2>
+
+<p>
+Feel free to contact me for collaborations,
+projects or internship opportunities.
+</p>
+
+<div class="info">
+<i class="fas fa-user"></i>
+Samruddhi Shendage
+</div>
+
+<div class="info">
+<i class="fas fa-envelope"></i>
+samruddhi@gmail.com
+</div>
+
+<div class="info">
+<i class="fas fa-phone"></i>
++91 9876543210
+</div>
+
+<div class="info">
+<i class="fas fa-location-dot"></i>
+Nashik, Maharashtra
+</div>
+
+<div class="social">
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fas fa-envelope"></i></a>
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Send Message</h2>
+
+<form>
+
+<div class="input-box">
+<input type="text" placeholder="Your Name" required>
+</div>
+
+<div class="input-box">
+<input type="email" placeholder="Your Email" required>
+</div>
+
+<div class="input-box">
+<input type="text" placeholder="Subject">
+</div>
+
+<div class="input-box">
+<textarea placeholder="Your Message"></textarea>
+</div>
+
+<button type="submit" class="btn">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
